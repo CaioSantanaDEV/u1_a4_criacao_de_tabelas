@@ -59,6 +59,12 @@ mysql -u root -p < sql/script_completo_mysql.sql
 
 > Para execução online sem instalação local, copie o conteúdo de `sql/script_completo_mysql.sql` para o [MyCompiler MySQL](https://www.mycompiler.io/pt/new/mysql).
 
-## Evidências de Execução
+## Evidências de Execução (MySQL via MyCompiler)
 
-> Os prints recortados do MySQL Workbench / MyCompiler devem ser adicionados em `docs/images/` após a execução no SGBD alvo.
+| Etapa | Evidência |
+| :--- | :--- |
+| Criação da tabela, carga inicial e `SELECT *` | ![Criação e carga](docs/images/fig1_criacao_carga.png) |
+| Consulta 1 — Filtro por departamento (`TI`) | ![Filtro TI](docs/images/fig2_consulta_ti.png) |
+| Consulta 2 — `UPPER` e aliases (`AS`) | ![UPPER e AS](docs/images/fig3_consulta_upper_alias.png) |
+| Consulta 3 — `SUM`, `GROUP BY` e `ORDER BY DESC` | ![Soma por departamento](docs/images/fig4_consulta_soma_grupo.png) |
+| Consulta 4 — Busca por prefixo (`LIKE 'A%'`) | ![Filtro LIKE](docs/images/fig5_consulta_like.png) |
