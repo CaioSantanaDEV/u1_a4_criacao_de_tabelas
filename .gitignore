@@ -1,0 +1,18 @@
+# Ambientes virtuais e caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Documentos acadêmicos locais (entregues fora do repositório de código)
+*.docx
+*.pdf
+
+# IDEs e sistema operacional
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
